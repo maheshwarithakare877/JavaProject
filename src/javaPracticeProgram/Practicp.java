@@ -1,7 +1,7 @@
 package javaPracticeProgram;
 
 public class Practicp {
-    public static void main(String[]arg)cl
+    public static void main(String[]arg)
     {
         int x=10,y=20;
         x=x+y;//30
